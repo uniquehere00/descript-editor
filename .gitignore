@@ -1,0 +1,17 @@
+﻿# Dependencies
+client/node_modules/
+server/node_modules/
+
+# Video files
+server/uploads/
+server/outputs/
+
+# Environment
+server/.env
+
+# Build
+server/dist/
+client/build/
+
+# Logs
+*.log

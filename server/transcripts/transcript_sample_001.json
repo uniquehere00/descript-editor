@@ -1,0 +1,30 @@
+{
+  "video_id": "sample_001",
+  "source_video": "video.mp4",
+  "clip_start": 0.0,
+  "clip_end": 45.0,
+  "words": [
+    { "id": "w001", "word": "I", "start": 0.30, "end": 0.42 },
+    { "id": "w002", "word": "think", "start": 0.43, "end": 0.70 },
+    { "id": "w003", "word": "small", "start": 0.71, "end": 1.05 },
+    { "id": "w004", "word": "hotel", "start": 1.06, "end": 1.38 },
+    { "id": "w005", "word": "owners", "start": 1.39, "end": 1.72 },
+    { "id": "w006", "word": "struggle", "start": 1.73, "end": 2.10 },
+    { "id": "w007", "word": "because", "start": 2.11, "end": 2.50 },
+    { "id": "w008", "word": "the", "start": 2.51, "end": 2.60 },
+    { "id": "w009", "word": "software", "start": 2.61, "end": 3.00 },
+    { "id": "w010", "word": "is", "start": 3.01, "end": 3.10 },
+    { "id": "w011", "word": "umm", "start": 3.11, "end": 3.30 },
+    { "id": "w012", "word": "too", "start": 3.31, "end": 3.52 },
+    { "id": "w013", "word": "complicated", "start": 3.53, "end": 4.10 },
+    { "id": "w014", "word": "and", "start": 4.11, "end": 4.25 },
+    { "id": "w015", "word": "they", "start": 4.26, "end": 4.50 },
+    { "id": "w016", "word": "do", "start": 4.51, "end": 4.65 },
+    { "id": "w017", "word": "not", "start": 4.66, "end": 4.80 },
+    { "id": "w018", "word": "want", "start": 4.81, "end": 5.10 },
+    { "id": "w019", "word": "to", "start": 5.11, "end": 5.20 },
+    { "id": "w020", "word": "click", "start": 5.21, "end": 5.60 },
+    { "id": "w021", "word": "ten", "start": 5.61, "end": 5.85 },
+    { "id": "w022", "word": "buttons", "start": 5.86, "end": 6.30 }
+  ]
+}
