@@ -44,3 +44,12 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+# Transcript Generation Steps
+
+1. Download the source video.
+2. Cut a 45-60 second clip from the video using FFmpeg.(Or you can skip this step and use the whole video)
+3. Run OpenAI Whisper on the clip to generate word-level timestamps.
+4. Whisper outputs `clip.json` containing every word with its start and end time .
+5. Run `convert_transcript.py` to reformat Whisper's output into `transcript_sample_001.json` , the exact format our app needs.
+6. Move the generated `transcript_sample_001.json` into `server/src/transcripts/`
